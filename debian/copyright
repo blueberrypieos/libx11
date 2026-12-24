@@ -1,0 +1,241 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: libX11
+Upstream-Contact: https://gitlab.freedesktop.org/xorg/lib/libx11/-/issues
+Source: https://gitlab.freedesktop.org/xorg/lib/libx11
+ tag libX11-1.8.14 (commit b8d5a7046a98a244ee8ca3c9c07fd617c800dde2)
+Files-Excluded: *
+Files-Included:
+ COPYING
+ nls/am_ET.UTF-8/Compose.pre
+ nls/armscii-8/Compose.pre
+ nls/compose.dir.pre
+ nls/cs_CZ.UTF-8/Compose.pre
+ nls/el_GR.UTF-8/Compose.pre
+ nls/en_US.UTF-8/Compose.pre
+ nls/fi_FI.UTF-8/Compose.pre
+ nls/georgian-academy/Compose.pre
+ nls/georgian-ps/Compose.pre
+ nls/ibm-cp1133/Compose.pre
+ nls/iscii-dev/Compose.pre
+ nls/isiri-3342/Compose.pre
+ nls/iso8859-1/Compose.pre
+ nls/iso8859-11/Compose.pre
+ nls/iso8859-13/Compose.pre
+ nls/iso8859-14/Compose.pre
+ nls/iso8859-15/Compose.pre
+ nls/iso8859-2/Compose.pre
+ nls/iso8859-3/Compose.pre
+ nls/iso8859-4/Compose.pre
+ nls/iso8859-5/Compose.pre
+ nls/iso8859-6/Compose.pre
+ nls/iso8859-7/Compose.pre
+ nls/iso8859-8/Compose.pre
+ nls/iso8859-9/Compose.pre
+ nls/iso8859-9e/Compose.pre
+ nls/ja/Compose.pre
+ nls/ja.JIS/Compose.pre
+ nls/ja.SJIS/Compose.pre
+ nls/ja_JP.UTF-8/Compose.pre
+ nls/km_KH.UTF-8/Compose.pre
+ nls/ko/Compose.pre
+ nls/ko_KR.UTF-8/Compose.pre
+ nls/koi8-c/Compose.pre
+ nls/koi8-r/Compose.pre
+ nls/koi8-u/Compose.pre
+ nls/locale.alias.pre
+ nls/microsoft-cp1251/Compose.pre
+ nls/microsoft-cp1255/Compose.pre
+ nls/microsoft-cp1256/Compose.pre
+ nls/mulelao-1/Compose.pre
+ nls/pt_BR.UTF-8/Compose.pre
+ nls/pt_PT.UTF-8/Compose.pre
+ nls/ru_RU.UTF-8/Compose.pre
+ nls/sr_RS.UTF-8/Compose.pre
+ nls/tatar-cyr/Compose.pre
+ nls/th_TH/Compose.pre
+ nls/th_TH.UTF-8/Compose.pre
+ nls/tscii-0/Compose.pre
+ nls/vi_VN.tcvn/Compose.pre
+ nls/vi_VN.viscii/Compose.pre
+ nls/zh_CN/Compose.pre
+ nls/zh_CN.UTF-8/Compose.pre
+ nls/zh_CN.gb18030/Compose.pre
+ nls/zh_CN.gbk/Compose.pre
+ nls/zh_HK.UTF-8/Compose.pre
+ nls/zh_HK.big5/Compose.pre
+ nls/zh_HK.big5hkscs/Compose.pre
+ nls/zh_TW/Compose.pre
+ nls/zh_TW.UTF-8/Compose.pre
+ nls/zh_TW.big5/Compose.pre
+
+Files: *
+Copyright: 1984-1994, 1998 The Open Group
+ 1985-1991, 1994, 1996 X Consortium
+ 1990-1992, 1999-2000, 2004, 2009-2010, 2015, 2017 Oracle and/or its affiliates
+ 2000 The XFree86 Project, Inc.
+ 2003-2006, 2008 Jamey Sharp, Josh Triplett
+ 2009 Red Hat, Inc.
+License: MIT and MIT-open-group and X11
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: debian/build/obj/am_ET.UTF-8/Compose
+ debian/build/obj/armscii-8/Compose
+ debian/build/obj/compose.dir
+ debian/build/obj/cs_CZ.UTF-8/Compose
+ debian/build/obj/el_GR.UTF-8/Compose
+ debian/build/obj/en_US.UTF-8/Compose
+ debian/build/obj/fi_FI.UTF-8/Compose
+ debian/build/obj/georgian-academy/Compose
+ debian/build/obj/georgian-ps/Compose
+ debian/build/obj/ibm-cp1133/Compose
+ debian/build/obj/iscii-dev/Compose
+ debian/build/obj/isiri-3342/Compose
+ debian/build/obj/iso8859-1/Compose
+ debian/build/obj/iso8859-11/Compose
+ debian/build/obj/iso8859-13/Compose
+ debian/build/obj/iso8859-14/Compose
+ debian/build/obj/iso8859-15/Compose
+ debian/build/obj/iso8859-2/Compose
+ debian/build/obj/iso8859-3/Compose
+ debian/build/obj/iso8859-4/Compose
+ debian/build/obj/iso8859-5/Compose
+ debian/build/obj/iso8859-6/Compose
+ debian/build/obj/iso8859-7/Compose
+ debian/build/obj/iso8859-8/Compose
+ debian/build/obj/iso8859-9/Compose
+ debian/build/obj/iso8859-9e/Compose
+ debian/build/obj/ja.JIS/Compose
+ debian/build/obj/ja.SJIS/Compose
+ debian/build/obj/ja/Compose
+ debian/build/obj/ja_JP.UTF-8/Compose
+ debian/build/obj/km_KH.UTF-8/Compose
+ debian/build/obj/ko/Compose
+ debian/build/obj/ko_KR.UTF-8/Compose
+ debian/build/obj/koi8-c/Compose
+ debian/build/obj/koi8-r/Compose
+ debian/build/obj/koi8-u/Compose
+ debian/build/obj/locale.alias
+ debian/build/obj/microsoft-cp1251/Compose
+ debian/build/obj/microsoft-cp1255/Compose
+ debian/build/obj/microsoft-cp1256/Compose
+ debian/build/obj/mulelao-1/Compose
+ debian/build/obj/pt_BR.UTF-8/Compose
+ debian/build/obj/pt_PT.UTF-8/Compose
+ debian/build/obj/ru_RU.UTF-8/Compose
+ debian/build/obj/sr_RS.UTF-8/Compose
+ debian/build/obj/tatar-cyr/Compose
+ debian/build/obj/th_TH.UTF-8/Compose
+ debian/build/obj/th_TH/Compose
+ debian/build/obj/tscii-0/Compose
+ debian/build/obj/vi_VN.tcvn/Compose
+ debian/build/obj/vi_VN.viscii/Compose
+ debian/build/obj/zh_CN.UTF-8/Compose
+ debian/build/obj/zh_CN.gb18030/Compose
+ debian/build/obj/zh_CN.gbk/Compose
+ debian/build/obj/zh_CN/Compose
+ debian/build/obj/zh_HK.UTF-8/Compose
+ debian/build/obj/zh_HK.big5/Compose
+ debian/build/obj/zh_HK.big5hkscs/Compose
+ debian/build/obj/zh_TW.UTF-8/Compose
+ debian/build/obj/zh_TW.big5/Compose
+ debian/build/obj/zh_TW/Compose
+Copyright: 1984-1994, 1998 The Open Group
+ 1985-1991, 1994, 1996 X Consortium
+ 1990-1992, 1999-2000, 2004, 2009-2010, 2015, 2017 Oracle and/or its affiliates
+ 2000 The XFree86 Project, Inc.
+ 2003-2006, 2008 Jamey Sharp, Josh Triplett
+ 2009 Red Hat, Inc.
+License: MIT and MIT-open-group and X11
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice (including the next
+ paragraph) shall be included in all copies or substantial portions of the
+ Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+ THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: MIT-open-group
+ Permission to use, copy, modify, distribute, and sell this software and its
+ documentation for any purpose is hereby granted without fee, provided that
+ the above copyright notice appear in all copies and that both that
+ copyright notice and this permission notice appear in supporting
+ documentation.
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+ OPEN GROUP BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+ AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ .
+ Except as contained in this notice, the name of The Open Group shall not be
+ used in advertising or otherwise to promote the sale, use or other dealings
+ in this Software without prior written authorization from The Open Group.
+
+License: X11
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE X CONSORTIUM BE LIABLE FOR ANY CLAIM, DAMAGES OR
+ OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+ .
+ Except as contained in this notice, the name of the X Consortium shall
+ not be used in advertising or otherwise to promote the sale, use or
+ other dealings in this Software without prior written authorization
+ from the X Consortium.

@@ -1,0 +1,5 @@
+libx11 (1.8.14+ds1-1) blueberry-pie-os; urgency=medium
+
+  * libX11 1.8.14, only its Compose tables
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Wed, 23 Dec 2026 00:00:00 +0000

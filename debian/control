@@ -1,0 +1,17 @@
+Source: libx11
+Section: community/x11
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1)
+Standards-Version: 4.7.4
+Homepage: https://www.x.org
+Vcs-Git: https://github.com/blueberrypieos/libx11.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/libx11
+Rules-Requires-Root: no
+
+Package: libx11-data
+Architecture: darwin-arm64
+Description: Compose tables for dead keys and the Compose key
+ Tables that turn a dead key and a letter, or the Compose key and two or
+ more keys, into one character. libxkbcommon reads them for the user's
+ locale. The library libX11 is not part of this package.
